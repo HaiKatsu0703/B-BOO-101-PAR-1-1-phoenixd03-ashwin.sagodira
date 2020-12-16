@@ -16,16 +16,15 @@ int static my_strlen(char const *str)
     return z;
 }
 
-char *my_strstr(char *str , char  const *to_find)
+char *my_strstr(char *str, char const *to_find)
 {
     int len = my_strlen(str);
     int len2 = my_strlen(to_find);
     int j = 0;
     int pos = -1;
-    char *res = malloc(sizeof(char) * len);
 
     for (int i = 0; i < len; i++) {
-        while (j < len2 && to_find[j] == str[i]) {
+        while (j < len2 && to_find[j] == str[i] && i < len) {
             if (!j)
                 pos = i;
             j++;
@@ -38,13 +37,9 @@ char *my_strstr(char *str , char  const *to_find)
         else
             break;
     }
-    if (pos != -1) {
-        int a = 0;
-
-        for(int k = pos; k < len; k++) {
-            res[a] = str[k];
-            a++;
-        }
-    }
-    return res;
+    if (pos == -1)
+        return NULL;
+    else {
+        return str + pos;
+    }   
 }
