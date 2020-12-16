@@ -19,6 +19,13 @@ clean:
 	rm -f *.gcno
 	rm -f *.gcda
 
-fclean: clean
+fclean: 
+	rm -f *.o
+	rm -f *.c~
+	rm -f *.~
+	rm -f *.h~
+	rm -f *.gcno
+	rm -f *.gcda
+
 
 re: fclean
