@@ -14,7 +14,8 @@ SRC	=	is_prime_number.c	\
 		show_number.c	\
 		show_string.c	\
 		to_number.c	\
-		my_putchar.c
+		my_putchar.c	\
+		my_putstr.c
 
 OBJ	=	$(SRC:.c=.o)
 

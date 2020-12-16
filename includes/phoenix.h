@@ -15,3 +15,4 @@ char *my_strcpy(char *dest , char  const *src);
 int  my_strncmp(char  const *s1 , char  const *s2 , int n);
 char *my_strstr(char *str , char  const *to_find);
 int my_strlen(char const *str);
+int  my_putstr(char const *str);
