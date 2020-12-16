@@ -5,23 +5,10 @@
 ## task01
 ##
 
-SRC	=	lib/phoenix/is_prime_number.c	\
-		lib/phoenix/my_strncmp.c	\
-		lib/phoenix/my_strcpy.c	\
-		lib/phoenix/my_strlen.c	\
-		lib/phoenix/my_strstr.c	\
-		lib/phoenix/reverse_string.c	\
-		lib/phoenix/show_number.c	\
-		lib/phoenix/show_string.c	\
-		lib/phoenix/to_number.c	\
-		lib/phoenix/my_putchar.c
+all:	makelib
 
-OBJ	=	$(SRC)
-
-NAME = libphoenix.a
-
-$(NAME):	$(OBJ)
-		ar rc $(NAME) $(OBJ)
+makelib:
+	make -C lib/phoenix
 
 clean:
 	rm $(NAME)

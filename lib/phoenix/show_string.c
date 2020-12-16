@@ -5,7 +5,21 @@
 ** show_string
 */
 
-#include "phoenix.h"
+#include <unistd.h>
+
+void static my_putchar(char c)
+{
+    write(1, &c, 1);
+}
+
+int static my_strlen(char const *str)
+{
+    int z = 0;
+
+    while (str[z] != '\0')
+        z++;
+    return z;
+}
 
 int show_string(char const *str)
 {

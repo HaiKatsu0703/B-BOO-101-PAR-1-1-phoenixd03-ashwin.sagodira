@@ -5,7 +5,12 @@
 ** show_number
 */
 
-#include "phoenix.h"
+#include <unistd.h>
+
+void static my_putchar(char c)
+{
+    write(1, &c, 1);
+}
 
 int show_number(int nb)
 {

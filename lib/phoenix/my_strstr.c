@@ -6,7 +6,15 @@
 */
 
 #include <stdlib.h>
-#include "phoenix.h"
+
+int static my_strlen(char const *str)
+{
+    int z = 0;
+
+    while (str[z] != '\0')
+        z++;
+    return z;
+}
 
 char *my_strstr(char *str , char  const *to_find)
 {

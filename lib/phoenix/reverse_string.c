@@ -5,17 +5,28 @@
 ** reverse_string
 */
 
-#include "phoenix.h"
+int static my_strlen(char const *str)
+{
+    int z = 0;
+
+    while (str[z] != '\0')
+        z++;
+    return z;
+}
 
 char *reverse_string(char *str)
 {
-    int len = my_strlen(str);
-    char *tmp = malloc(sizeof(char) * len);
-
-    for (int i = len; i >= 0; i--) {
-        tmp[i] = str[i];
-        my_putchar(tmp[i]);
+    char a;
+    int i = 0;
+    int z = my_strlen(str);
+    z--;
+    while (i < z)
+    {
+        a = str[i];
+        str[i] = str[z];
+        str[z] = a;
+        i++;
+        z--;
     }
-    my_putchar('\n');
-    return tmp;
+    return str;
 }
