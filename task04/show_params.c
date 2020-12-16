@@ -5,7 +5,7 @@
 ** show_params
 */
 
-#include "phoenix.h"
+#include "../includes/phoenix.h"
 
 int main(int argc, char **argv)
 {
@@ -14,4 +14,5 @@ int main(int argc, char **argv)
         my_putstr(argv[i]);
         my_putchar('\n');
     }
+    return 0;
 }
