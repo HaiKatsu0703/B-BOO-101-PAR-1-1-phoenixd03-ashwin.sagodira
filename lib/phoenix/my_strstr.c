@@ -15,6 +15,21 @@ int static my_strlen(char const *str)
         z++;
     return z;
 }
+/*
+char *my_strstr(char *str, char const *to_find)
+{
+int j = 0;
+
+for (int i = 0; str[i] != '\0'; i++) {
+if (str[i] == to_find[0]) {
+for (j = 0; to_find[j] == str[i]; j++)
+i++;
+if (to_find[j] == '\0')
+return str + (i - j);
+}
+}
+return 0;
+}*/
 
 char *my_strstr(char *str, char const *to_find)
 {
