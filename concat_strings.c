@@ -13,10 +13,8 @@ char *concat_strings(char *dest , char  const *src)
     size_t dest_lenght = my_strlen(dest);
     size_t z;
 
-    while (src[z] != '\0')
-    {
+    for (z = 0; src[z] != '\0'; z++) {
         dest[dest_lenght + z] = src[z];
-        z++;
     }
     dest[dest_lenght + z] = '\0';
 
