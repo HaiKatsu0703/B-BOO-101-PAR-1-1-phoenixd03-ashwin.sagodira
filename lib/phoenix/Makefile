@@ -32,6 +32,14 @@ clean:
 	rm -f *.~
 	rm -f *.h~
 
+fclean:
+	rm -f *.o
+	rm -f *.c~
+	rm -f *.~
+	rm -f *.h~
+	rm -f *.gcno
+	rm -f *.gcda
+
 re:	clean all
 
 all:	clean
